@@ -68,3 +68,9 @@
  </tr>
 </table>
 <br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Satyanarayan232&theme=tokyo-night"/>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;MERN+Stack+Learner;Java+Developer;UI%2FUX+Designer&center=true&width=500&height=45">
+</p>

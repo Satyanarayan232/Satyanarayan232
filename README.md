@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Satya%20Developer&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
+
 <h1 align="center">Hi 👋, I'm Satya</h1>
 <h3 align="center">A passionate developer from India</h3>
 <br/>
@@ -77,7 +77,7 @@
 </p>
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Satyanarayan232&theme=tokyonight"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
 </p>
 
 
@@ -90,3 +90,5 @@
 <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50"/>
 </a>
 </p>
+
+<img src="https://profile-counter.glitch.me/Satyanarayan232/count.svg"/>

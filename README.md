@@ -74,3 +74,12 @@
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;MERN+Stack+Learner;Java+Developer;UI%2FUX+Designer&center=true&width=500&height=45">
 </p>
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=Satyanarayan232&theme=tokyonight"/>
+</p>
+
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satyanarayan232&layout=compact&theme=tokyonight"/>
+</p>

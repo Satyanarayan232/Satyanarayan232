@@ -1,3 +1,4 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Satya%20Developer&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
 <h1 align="center">Hi 👋, I'm Satya</h1>
 <h3 align="center">A passionate developer from India</h3>
 <br/>
@@ -69,7 +70,7 @@
 </table>
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Satyanarayan232&theme=tokyo-night"/>
+
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;MERN+Stack+Learner;Java+Developer;UI%2FUX+Designer&center=true&width=500&height=45">
@@ -82,4 +83,10 @@
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satyanarayan232&layout=compact&theme=tokyonight"/>
+</p>
+
+<p align="center">
+<a href="https://www.buymeacoffee.com/">
+<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50"/>
+</a>
 </p>
